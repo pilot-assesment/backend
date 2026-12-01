@@ -1,9 +1,8 @@
 FROM maven:3.9.11-eclipse-temurin-21 AS build
 WORKDIR /app
 COPY pom.xml ./
-RUN mvn -B dependency:go-offline
 COPY src ./src
-RUN mvn -B package
+RUN --mount=type=cache,target=/root/.m2 mvn -B -ntp package
 
 FROM eclipse-temurin:21-jre-alpine
 RUN addgroup -S flightline && adduser -S flightline -G flightline
