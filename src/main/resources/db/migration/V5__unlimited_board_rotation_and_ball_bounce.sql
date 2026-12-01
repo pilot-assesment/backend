@@ -1,0 +1,4 @@
+-- The new browser simulation supports full board rotation and airborne ball
+-- collisions. Keep earlier configurations unchanged for existing sessions.
+INSERT INTO exercise_configurations (id, exercise_id, configuration_json, version) VALUES
+(4, 1, '{"schemaVersion":2,"version":4,"segmentCount":7,"segmentDuration":30,"targetSequence":[3,2,4,1,5,0,6],"physics":{"fixedStepHz":120,"boardLength":14,"ballRadius":0.9,"gravity":9.81,"rollingFactor":0.7142857143,"ballFriction":0.22,"boardDamping":2,"playerImpulse":0.65,"ballTorqueInfluence":0.9,"maxAngularVelocity":1.2,"dropHeight":2.2,"ballRestitution":0.45},"concentration":{"defaultDifficulty":6,"slow":{"intervalMin":4,"intervalMax":6,"visibleFor":2.2,"responseLimit":2.2},"fast":{"intervalMin":0.8,"intervalMax":1.5,"visibleFor":0.65,"responseLimit":0.65},"leftProbability":0.5,"colorWeights":{"red":1,"green":1,"blue":1}}}', 4);

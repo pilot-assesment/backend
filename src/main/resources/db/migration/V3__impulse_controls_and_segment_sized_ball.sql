@@ -1,0 +1,4 @@
+-- Preserve version 1 unchanged. Version 2 uses one angular impulse per distinct
+-- key press and a ball with diameter 90% of one target segment (1.8 / 2 units).
+INSERT INTO exercise_configurations (id, exercise_id, configuration_json, version) VALUES
+(2, 1, '{"schemaVersion":2,"version":2,"segmentCount":7,"segmentDuration":30,"targetSequence":[3,2,4,1,5,0,6],"physics":{"fixedStepHz":120,"boardLength":14,"ballRadius":0.9,"gravity":9.81,"rollingFactor":0.7142857143,"ballFriction":0.22,"boardDamping":2,"playerImpulse":0.32,"ballTorqueInfluence":0.9,"maxBoardAngle":0.32,"maxAngularVelocity":1.2,"dropHeight":2.2},"concentration":{"defaultDifficulty":6,"slow":{"intervalMin":4,"intervalMax":6,"visibleFor":2.2,"responseLimit":2.2},"fast":{"intervalMin":0.8,"intervalMax":1.5,"visibleFor":0.65,"responseLimit":0.65},"leftProbability":0.5,"colorWeights":{"red":1,"green":1,"blue":1}}}', 2);

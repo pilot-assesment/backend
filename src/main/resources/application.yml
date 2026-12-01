@@ -1,0 +1,31 @@
+spring:
+  application:
+    name: flightline-api
+  datasource:
+    url: ${DB_URL:jdbc:mariadb://localhost:3306/flightline}
+    username: ${DB_USERNAME:flightline}
+    password: ${DB_PASSWORD:flightline_local}
+    hikari:
+      maximum-pool-size: 5
+      connection-timeout: 10000
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
+server:
+  port: ${SERVER_PORT:8080}
+  error:
+    include-message: never
+    include-stacktrace: never
+app:
+  cors-allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:5173,http://127.0.0.1:5173}
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      show-details: never

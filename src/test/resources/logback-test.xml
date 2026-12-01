@@ -1,0 +1,8 @@
+<configuration>
+  <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+    <encoder><pattern>%level %logger{32} - %msg%n</pattern></encoder>
+  </appender>
+  <!-- Error-path tests intentionally exercise this handler. Keep reports concise. -->
+  <logger name="com.flightline.catalogue.ApiExceptionHandler" level="OFF"/>
+  <root level="WARN"><appender-ref ref="CONSOLE"/></root>
+</configuration>
